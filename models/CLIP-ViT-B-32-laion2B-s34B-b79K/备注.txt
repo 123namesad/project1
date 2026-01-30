@@ -1,0 +1,1 @@
+这里放模型：open_clip_pytorch_model.bin，在官方网站上下载。模型有几百MB，传上去很慢。
